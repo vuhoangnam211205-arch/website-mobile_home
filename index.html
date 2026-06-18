@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Home</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #74ebd5, #acb6e5);
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        width: 360px;
+        min-height: 700px;
+
+        background: white;
+
+        border-radius: 25px;
+        overflow: hidden;
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        background: #3498db;
+        color: white;
+
+        padding: 25px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      header h1 {
+        font-size: 26px;
+      }
+
+      header button {
+        background: white;
+        color: #3498db;
+
+        border: none;
+
+        padding: 10px 15px;
+
+        border-radius: 20px;
+
+        font-weight: bold;
+
+        cursor: pointer;
+      }
+
+      main {
+        flex: 1;
+        padding: 20px;
+      }
+
+      .welcome {
+        background: linear-gradient(135deg, #3498db, #6dd5fa);
+
+        color: white;
+
+        padding: 20px;
+
+        border-radius: 20px;
+
+        margin-bottom: 25px;
+      }
+
+      .welcome h2 {
+        margin-bottom: 10px;
+      }
+
+      .popular h2 {
+        margin-bottom: 15px;
+        color: #333;
+      }
+
+      .card {
+        background: #f8f9fa;
+
+        padding: 18px;
+
+        border-radius: 18px;
+
+        margin-bottom: 18px;
+
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card h3 {
+        color: #2c3e50;
+        margin-bottom: 8px;
+      }
+
+      .card p {
+        color: #777;
+        margin-bottom: 15px;
+      }
+
+      .card button {
+        background: #3498db;
+        color: white;
+
+        border: none;
+
+        padding: 10px 20px;
+
+        border-radius: 20px;
+
+        cursor: pointer;
+      }
+
+      .card button:hover {
+        background: #2980b9;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-around;
+
+        background: white;
+
+        border-top: 1px solid #ddd;
+
+        padding: 18px 0;
+      }
+
+      nav a {
+        text-decoration: none;
+
+        color: #555;
+
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #3498db;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <h1>City Explorer</h1>
+        <button type="button">🔍 Search</button>
+      </header>
+
+      <main>
+        <section class="welcome">
+          <h2>Welcome Back</h2>
+          <p>Plan your next weekend in one tap.</p>
+        </section>
+
+        <section class="popular">
+          <h2>Popular Places</h2>
+
+          <article class="card">
+            <h3>Old Town Market</h3>
+            <p>Food and crafts</p>
+            <button type="button">View</button>
+          </article>
+
+          <article class="card">
+            <h3>River Walk</h3>
+            <p>Morning trail</p>
+            <button type="button">View</button>
+          </article>
+
+          <article class="card">
+            <h3>Art Street</h3>
+            <p>Weekend events</p>
+            <button type="button">View</button>
+          </article>
+        </section>
+      </main>
+
+      <nav>
+        <a href="#">🏠 Home</a>
+        <a href="#">🗺 Map</a>
+        <a href="#">❤️ Saved</a>
+        <a href="#">👤 Profile</a>
+      </nav>
+    </div>
+  </body>
+</html>
